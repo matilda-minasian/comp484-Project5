@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSUN Campus Map</title>
+  <link rel="stylesheet" href="style/style.css" />
+</head>
+<body>
+
+  <!-- left side score div -->
+  <div id="side-panel">
+    <div id="panel-header">
+      <h1>CSUN Campus Map Quiz</h1>
+    </div>
+
+    <div id="status-bar">
+      <div class="status">
+        <span class="status-label">SCORE:</span>
+        <span class="status-value" id="score-value">0</span>
+      </div>
+      <div class="status">
+        <span class="status-label">QUESTION:</span>
+        <span class="status-value" id="question-value">1 / 5</span>
+      </div>
+    </div>
+
+    <div id="map-hint">Double-click to place a marker!</div>
+
+    <div id="question-container">
+      <div class="question-prompt">Find on the map -></div>
+      <div class="question-name" id="question-name">Loading...</div>
+    </div>
+
+    <div id="score-history">
+      <div id="score-list"></div>
+    </div>
+
+    <div id="final-screen">
+      <div class="score-label">FINAL SCORE:</div>
+      <div class="score-big" id="final-big">-</div>
+      <div class="score-detail" id="final-detail"></div>
+    </div>
+  </div>
+
+  <!-- map div -->
+   <script
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyC7fz9egkXirSM7Wn762LVAn8JblAeFQ1Y&callback=initMap"
+        async defer>
+    </script>
+  <div id="map"></div>
+  <script src="js/map.js"></script>
+  
+
+</body>
+</html>
